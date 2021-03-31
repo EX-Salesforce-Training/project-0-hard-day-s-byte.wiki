@@ -5,3 +5,5 @@ Today we went over our ERDs at the start of today. All of us are still working o
 (Please feel free to add to todays notes! - Danny)
 
 Josh - Built ERD and started making custom Objects. Had issue with standard object vs custom and where they are applicable. 
+
+David - Built ERD and started modeling in playground. Issues came up surrounding linking Product to other objects (may need to create custom object), and whether or not the standard objects fit the needs of ERD.
