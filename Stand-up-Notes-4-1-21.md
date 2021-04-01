@@ -1,0 +1,1 @@
+Everyone is wrapping up/done with their ERDs for their projects. Some of us are now working on setting up the orgs. Doesn't sound like we've run into any major roadblocks so far.
