@@ -11,3 +11,5 @@ David - Built ERD and started modeling in playground. Issues came up surrounding
 Michelle - Built ERD and began working on incorporating fields into standard objects and creating custom objects. 
 
 Syed - Built ERD and finalizing any edits to it. Starting to think about inserting fields as well.
+
+Zac - Built ERD and reviewed potential changes that could be made to improve it.
