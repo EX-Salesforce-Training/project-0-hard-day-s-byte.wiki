@@ -1,3 +1,5 @@
 Everyone is wrapping up/done with their ERDs for their projects. Some of us are now working on setting up the orgs. Doesn't sound like we've run into any major roadblocks so far.
 
 David - Finished revision of ERD. Objects from data model are in Playground, and most fields and relationships are finished. Started org chart to aid in security implementation. 
+
+Syed - Started implementing parts of ERD while also starting to think more about what fields to populate with in each object. Also took some time out to review learned material on Trailhead.
