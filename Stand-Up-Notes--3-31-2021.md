@@ -9,3 +9,5 @@ Josh - Built ERD and started making custom Objects. Had issue with standard obje
 David - Built ERD and started modeling in playground. Issues came up surrounding linking Product to other objects (may need to create custom object), and whether or not the standard objects fit the needs of ERD.
 
 Michelle - Built ERD and began working on incorporating fields into standard objects and creating custom objects. 
+
+Syed - Built ERD and finalizing any edits to it. Starting to think about inserting fields as well.
