@@ -1,7 +1,5 @@
 
 
-Danny - (was absent)
-
 David - Data model is finished, still working on finalizing the roles in the organization and deciding what they would need access to. Will also review security.
 
 Josh - Refigured a couple of objects to create better inventory sytem. Working through a lot of security, didn't realize there was a lot more considerations that would affect the security in data model.
