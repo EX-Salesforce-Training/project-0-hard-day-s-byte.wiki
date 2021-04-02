@@ -1,1 +1,1 @@
-Welcome to the project-0-hard-day-s-byte wiki!
+Welcome to Hard Day's Byte's Wiki for Project 0!
