@@ -2,7 +2,7 @@
 
 David - Data model is finished, still working on finalizing the roles in the organization and deciding what they would need access to. Will also review security.
 
-Josh - Refigured a couple of objects to create better inventory sytem. Working through a lot of security, didn't realize there was a lot more considerations that would affect the security in data model.
+Josh - Refigured a couple of objects to create better inventory sytem. Working through a lot of security, didn't realize there was a lot more considerations that would affect the security in data model. Started working with Record Types on Accounts to set up master-detail field lookups. 
 
 Michelle - Reviewed security slides and started planning out object and field security, but has not implement it yet. Wants to understand fully before implementation.
 
