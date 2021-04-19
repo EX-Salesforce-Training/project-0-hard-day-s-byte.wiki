@@ -7,3 +7,4 @@ Josh - Having trouble with email templates--cannot access parent-child relations
 Michelle - Had issue with getting a flow to be able to run or even show up, whether for debugging or on page.
 
 Numair - Finished most automation, has last flow lined out. Couldn't find a good enough use case for flow. Not stuck exactly, but wants to implement something other than a screen flow and make it unique from a process.
+~~~
